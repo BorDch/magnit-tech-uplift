@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+venv/
+
+data/*.parquet
+data/*.csv
+data/*.xlsx
+
+artifacts/*.joblib
+artifacts/*.pkl
+artifacts/*.json
+
+predictions.csv

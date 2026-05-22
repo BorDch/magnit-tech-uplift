@@ -1,0 +1,50 @@
+{
+  "model_type": "hurdle_t",
+  "valid_size": 0.2,
+  "top_fraction": 0.1,
+  "uplift_at_10": 20.60510800946347,
+  "bootstrap": {
+    "mean": 20.77334070838921,
+    "lower": 17.08584676100366,
+    "upper": 24.55558450909056,
+    "n_bootstrap": 200
+  },
+  "uplift_curve": [
+    {
+      "top_fraction": 0.01,
+      "uplift": 83.91222166666667
+    },
+    {
+      "top_fraction": 0.02,
+      "uplift": 60.34013810920261
+    },
+    {
+      "top_fraction": 0.05,
+      "uplift": 34.19255859327954
+    },
+    {
+      "top_fraction": 0.1,
+      "uplift": 20.60510800946347
+    },
+    {
+      "top_fraction": 0.15,
+      "uplift": 14.484695165366446
+    },
+    {
+      "top_fraction": 0.2,
+      "uplift": 11.812844261446322
+    },
+    {
+      "top_fraction": 0.3,
+      "uplift": 7.901574822392128
+    },
+    {
+      "top_fraction": 0.5,
+      "uplift": 4.827611250825722
+    },
+    {
+      "top_fraction": 1.0,
+      "uplift": 2.37388802925436
+    }
+  ]
+}
